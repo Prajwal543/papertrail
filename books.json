@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "category": "Fiction",
+    "price": 550,
+    "image": "images/alchemist.jpg",
+    "description": "A philosophical story about following your dreams."
+  },
+  {
+    "id": 2,
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "category": "Finance",
+    "price": 650,
+    "image": "images/richdad.jpg",
+    "description": "A book about financial literacy and building wealth."
+  },
+  {
+    "id": 3,
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "price": 1200,
+    "image": "images/harrypotter1.jpg",
+    "description": "The first book in the Harry Potter series."
+  },
+  {
+    "id": 4,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Psychology",
+    "price": 800,
+    "image": "images/thinkingfastslow.jpg",
+    "description": "Insights into how humans think and make decisions."
+  },
+  {
+    "id": 5,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Self-Help",
+    "price": 750,
+    "image": "images/atomichabits.jpg",
+    "description": "A guide to building good habits and breaking bad ones."
+  },
+  {
+    "id": 6,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "price": 1100,
+    "image": "images/hobbit.jpg",
+    "description": "A prelude to the Lord of the Rings series."
+  },
+  {
+    "id": 7,
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "price": 950,
+    "image": "images/sapiens.jpg",
+    "description": "A historical overview of humanity's development."
+  },
+  {
+    "id": 8,
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "category": "Spiritual",
+    "price": 700,
+    "image": "images/powerofnow.jpg",
+    "description": "A guide to living in the present moment."
+  },
+  {
+    "id": 9,
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Fiction",
+    "price": 600,
+    "image": "images/1984.jpg",
+    "description": "A dystopian novel about totalitarian society."
+  },
+  {
+    "id": 10,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "price": 1400,
+    "image": "images/cleancode.jpg",
+    "description": "A guide to writing clean and maintainable code."
+  },
+  {
+    "id": 11,
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "category": "Business",
+    "price": 850,
+    "image": "images/leanstartup.jpg",
+    "description": "Methodology for building a successful startup."
+  },
+  {
+    "id": 12,
+    "title": "Educated",
+    "author": "Tara Westover",
+    "category": "Biography",
+    "price": 900,
+    "image": "images/educated.jpg",
+    "description": "A memoir about growing up in a strict family and pursuing education."
+  }
+]

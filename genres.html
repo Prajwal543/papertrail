@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore - Genres</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>PaperTrail</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="genres.html">Genres</a></li>
+                    <li><a href="account.html">Account</a></li>
+                    <li><a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="genre-list">
+            <h2>Browse by Genre</h2>
+            <div class="genre-grid">
+                <div class="genre-card" onclick="filterBooks('Fiction')">
+                    <img src="image11/image-removebg-preview.png" alt="image">
+                    <h3>Fiction</h3>
+                    <p>Explore imaginative stories</p>
+                </div>
+                <div class="genre-card" onclick="filterBooks('Finance')">
+                    <img src="image11/image-removebg1.png" alt="image">
+                    <h3>Finance</h3>
+                    <p>Learn about money management</p>
+                </div>
+                <div class="genre-card" onclick="filterBooks('Fantasy')">
+                    <img src="image11/image-removebg2.png" alt="image">
+                    <h3>Fantasy</h3>
+                    <p>Enter magical worlds</p>
+                </div>
+                <div class="genre-card" onclick="filterBooks('Psychology')">
+                    <img src="image11/image-removebg5.png" alt="image">
+                    <h3>Psychology</h3>
+                    <p>Understand the human mind</p>
+                </div>
+                <div class="genre-card" onclick="filterBooks('Self-Help')">
+                    <img src="image11/image-removebg4.png" alt="image">
+                    <h3>Self-Help</h3>
+                    <p>Improve your life</p>
+                </div>
+                <div class="genre-card" onclick="filterBooks('History')">
+                    <img src="image11/image-removebg3.png" alt="image">
+                    <h3>History</h3>
+                    <p>Learn from the past</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 PaperTrail. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

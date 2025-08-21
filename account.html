@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore - Account</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>PaperTrail</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="genres.html">Genres</a></li>
+                    <li><a href="account.html">Account</a></li>
+                    <li><a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="account-info">
+            <h2>Your Account</h2>
+            <div class="account-details">
+                <div class="account-section">
+                    <h3>Personal Information</h3>
+                    <p><strong>Name:</strong> John Doe</p>
+                    <p><strong>Email:</strong> john@example.com</p>
+                    <button class="edit-btn">Edit Information</button>
+                </div>
+                <div class="account-section">
+                    <h3>Order History</h3>
+                    <p>No recent orders</p>
+                    <button class="view-all-btn">View All Orders</button>
+                </div>
+            </div>
+             <div class="sign-in-section">
+        <p>Not signed in yet?</p>
+        <a href="login.html"><button class="sign-in-btn">Sign In</button></a>
+    </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 BookStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
